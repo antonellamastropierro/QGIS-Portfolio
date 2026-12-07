@@ -16,7 +16,7 @@ Skills learned:
 * uploading a raster layer of a historic map using the Georeferencing tool in the 'Layer' tab
 * selecting specific points from all over to match and align from the historic map JPG and the base map
 * selecting the transformation type to Polynomial 2: this type accounts for curvature to warp the image to match with the real life coordinates
-* creating another georeferenced map with transformation type Thin Plate Spline (TPS): more aggressive approach that allows for more distortion
+* creating another georeferenced map with transformation type Thin Plate Spline (TPS): acts like a rubber sheet that forces every point with 100% accuracy
 * viewing the pixel error/difference in the Residual pixels column
 * overlaying the georeferenced historic maps over the base map and comparing
 
